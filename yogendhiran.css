@@ -1,0 +1,12 @@
+.e{
+    border-color:black;
+    border-width:2px;
+    border-style:solid;
+    display:inline-block;
+    width:300px;
+}
+div:hover{
+  background-color: black;
+ cursor:pointer;
+  color: white;
+}
